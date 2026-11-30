@@ -22,3 +22,5 @@ laptops["price_per_gb"] = (laptops["price"] / laptops["ram_gb"]).round(1)
 print("\nTwo laptops with lowest price per GB of RAM:")
 print(laptops.sort_values("price_per_gb").head(2))
 
+print("\nDell laptops:")
+print(laptops[laptops["brand"] == "Dell"])
