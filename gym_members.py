@@ -34,3 +34,6 @@ print("Shape of y:", y.shape)
 
 print("\nFirst two rows of X:")
 print(X.head(2))
+
+print("\nRenewed and non-renewed members:")
+print(gym["renewed"].value_counts())
